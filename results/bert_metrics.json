@@ -1,0 +1,7 @@
+{
+  "n": 3080,
+  "accuracy": 0.9013,
+  "macro_f1": 0.9016,
+  "invalid_outputs": 0,
+  "seconds_per_1000": 0.5
+}

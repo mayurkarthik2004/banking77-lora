@@ -1,0 +1,3 @@
+Qwen is licensed under the Qwen RESEARCH LICENSE AGREEMENT, Copyright (c) Alibaba Cloud. All Rights Reserved.
+
+This repository contains a LoRA adapter trained on top of Qwen2.5-3B-Instruct. The adapter weights are a modification made by Mayur Nookala in December 2026.
